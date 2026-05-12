@@ -77,3 +77,7 @@ This project allowed me to demonstrate and strengthen several key skills includi
 ### Conclusion
 
 This internship task gave me valuable hands-on experience in the real-world process of website redesign using **Figma**. Working with a brand as established as Uber pushed me to think critically about every design decision — from color psychology to font pairing to image selection. The result is a landing page that feels **fresher, more modern, and more engaging** while staying true to Uber's core brand values of reliability, speed, and accessibility. This project has significantly enhanced my confidence in Figma as a professional design tool and my ability to translate creative ideas into compelling, high-fidelity visual designs.
+
+##OUTPUT
+
+<img width="825" height="802" alt="Image" src="https://github.com/user-attachments/assets/b491db25-ea3f-4ca9-b1a7-7a9167d91c6c" />
